@@ -35,8 +35,8 @@ Add rules
 ### Create tunnel
 1. Sign in to [Cloudflare](https://dash.cloudflare.com/)
 2. Zero Trust Option
-3. Networks -> Tunnels
-4. Click on Add a tunnel
+3. Networks -> Connectors
+4. Click on Create a tunnel
 5. Select Cloudflared
 6. Add a published application route
 
